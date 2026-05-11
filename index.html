@@ -1,0 +1,216 @@
+# Updated HTML (index.html)
+
+```html
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <link
+      href="https://cdn.jsdelivr.net/npm/remixicon@3.2.0/fonts/remixicon.css"
+      rel="stylesheet"
+    />
+
+    <link rel="stylesheet" href="style.css" />
+
+    <title>Afshana | Portfolio</title>
+  </head>
+
+  <body>
+    <nav>
+      <div class="nav__content">
+        <div class="logo"><a href="#home">Afshana</a></div>
+
+        <label for="check" class="checkbox">
+          <i class="ri-menu-line"></i>
+        </label>
+
+        <input type="checkbox" name="check" id="check" />
+
+        <ul>
+          <li><a href="#home">Home</a></li>
+          <li><a href="#about">About</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#resume">Resume</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <section class="section" id="home">
+      <div class="section__container">
+        <div class="content">
+          <p class="subtitle">HELLO</p>
+
+          <h1 class="title">
+            I'm <span>Afshana</span><br />
+            an AI student
+          </h1>
+
+          <p class="description">
+            I focus on building practical AI-driven solutions through projects,
+            hackathons, and experimentation. My interests revolve around
+            intelligent systems, NLP, UI/UX, and solving real-world problems
+            through technology.
+          </p>
+
+          <div class="hero__badges">
+            <span>AI & DS Student</span>
+            <span>Hackathon Enthusiast</span>
+            <span>Creative Thinker</span>
+          </div>
+        </div>
+
+        <div class="image">
+          <img src="portfolio_img1.jpeg" alt="profile" />
+        </div>
+      </div>
+    </section>
+
+    <section class="about section__space" id="about">
+      <h2 class="section__title">About Me</h2>
+
+      <div class="about__container">
+       <div class="about__card education__card">
+  <i class="ri-graduation-cap-line"></i>
+  <h3>Education</h3>
+
+  <div class="edu__item">
+    <h4>B.Tech Artificial Intelligence & Data Science</h4>
+    <p>Karpagam Institute of Technology, Coimbatore</p>
+    <p>2023 - 2027</p>
+    <span class="badge">CGPA: 8.5</span>
+  </div>
+</div>
+
+        <div class="about__card">
+          <i class="ri-lightbulb-line"></i>
+          <h3>Interests</h3>
+          <p>
+            Passionate about building AI-powered solutions through hackathons and hands-on projects. I enjoy turning ideas into working prototypes using Machine Learning, NLP, and LLM-based systems like RAG pipelines. Strong interest in solving real-world problems in domains like finance, telecom, and automation through intelligent systems.
+          </p>
+        </div>
+
+        <div class="about__card">
+          <i class="ri-palette-line"></i>
+          <h3>Creative Side</h3>
+          <p>
+            I express creativity through drawing, visual design, and journaling. I enjoy turning ideas into visual concepts, which helps me think like a designer while building technical projects. This blend of creativity and logic allows me to design intuitive interfaces and improve the user experience in AI and software projects.
+          </p>
+        </div>
+      </div>
+    </section>
+
+<section class="skills section__space" id="skills">
+  <h2 class="section__title">Skills</h2>
+
+  <div class="skills__grid">
+
+    <div class="skill__card">
+      <h3>Programming Languages</h3>
+      <p>Python • Java • PostgreSQL</p>
+    </div>
+
+    <div class="skill__card">
+      <h3>Problem Solving</h3>
+      <p>HackerRank • LeetCode</p>
+    </div>
+
+    <div class="skill__card">
+      <h3>ML & DL Libraries</h3>
+      <p>pandas • numpy • scikit-learn • PyTorch • HuggingFace Transformers • spaCy • NLTK</p>
+    </div>
+
+    <div class="skill__card">
+      <h3>Web Development</h3>
+      <p>HTML • CSS • JavaScript</p>
+    </div>
+
+    <div class="skill__card">
+      <h3>Tools & Technologies</h3>
+      <p>Docker • Power BI • Excel • AWS • Git/GitHub • Snowflake • Kafka</p>
+    </div>
+
+  </div>
+</section>
+    </section>
+
+    <section class="projects section__space" id="projects">
+      <h2 class="section__title">Projects</h2>
+
+      <div class="projects__container">
+        <div class="project__card">
+          <h3>FinanceInsight</h3>
+          <p>
+            An AI-powered financial document intelligence system.
+            Automates the extraction of named entities and financial metrics from unstructured documents.
+            The system combines an NER model (FinBERT) and an LLM (Gemini).
+          </p>
+          <a href="https://github.com/Afshana455/FinanceInsight" target="_blank" class="repo__link">
+    View Code →
+  </a>
+        </div>
+
+        <div class="project__card">
+          <h3>Agent Desk</h3>
+          <p>
+            Developed an AI-powered support assistant designed to help telecom call center agents handle customer queries more efficiently. The system uses a Retrieval-Augmented Generation (RAG) approach to fetch relevant information from structured knowledge sources and generate context-aware responses in real time.
+          </p>
+          <a href="https://github.com/Afshana455/ai_call_center" target="_blank" class="repo__link">
+  View Code →
+</a>
+        </div>
+
+        <div class="project__card">
+          <h3>Wattrix</h3>
+          <p>
+            Developed an AI-based system to monitor and analyze appliance-wise electricity consumption in real time. The system tracks usage patterns of individual electrical devices and provides insights to optimize energy consumption and improve efficiency.
+          </p>
+          <a href="https://github.com/Afshana455/Wattrix" target="_blank" class="repo__link">
+  View Code →
+</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="resume section__space" id="resume">
+      <h2 class="section__title">Resume</h2>
+
+      <div class="resume__card">
+        <p>
+          Explore my resume to know more about my technical skills,
+          certifications, projects, and achievements.
+        </p>
+
+        <a href="Afshana_Resume.pdf" download class="resume__btn">
+  Download Resume
+</a>
+      </div>
+    </section>
+
+    <section class="contact section__space" id="contact">
+      <h2 class="section__title">Contact</h2>
+
+      <div class="contact__container">
+        <div class="contact__card">
+          <i class="ri-mail-line"></i>
+          <p><a href="mailto:afshanaahamed305mail@gmail.com">afshanaahamed305mail@gmail.com</a></p>
+        </div>
+
+        <div class="contact__card">
+          <i class="ri-linkedin-box-line"></i>
+          <p><a href = "https://www.linkedin.com/in/afshana-r-61a64b2a5/" target="_blank">LinkedIn</a></p>
+        </div>
+
+        <div class="contact__card">
+          <i class="ri-github-line"></i>
+          <p><a href = "https://github.com/Afshana455" target="_blank">GitHub</a></p>
+        </div>
+      </div>
+    </section>
+
+  </body>
+</html>
